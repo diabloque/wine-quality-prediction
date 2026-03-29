@@ -12,10 +12,12 @@ A machine learning project that uses physicochemical properties of red wine to p
 
 ```
 wine-quality-prediction/
-├── winequality-red.csv     # Dataset (1599 samples, 11 features)
-├── wine .ipynb             # Main analysis notebook
-├── requirements.txt
-└── README.md
+├── winequality-red.csv  # Main data file
+├── wine .ipynb          # Notebook with full analysis
+├── demo.py              # Quick script to run predictions
+├── run_demo.ps1         # PowerShell shortcut for Windows
+├── requirements.txt     # Python packages to install
+└── README.md            # Project guide
 ```
 
 ## Getting Started
@@ -25,7 +27,30 @@ wine-quality-prediction/
 pip install -r requirements.txt
 ```
 
-### 2. Run the notebook
+### 2. Run the quick demo
+```bash
+python demo.py
+```
+
+Optional:
+
+```bash
+# Save model artifacts after training
+python demo.py --save-artifacts
+
+# Reuse saved model + scaler
+python demo.py --load-artifacts
+```
+
+Windows PowerShell shortcut:
+
+```powershell
+.\run_demo.ps1
+.\run_demo.ps1 -SaveArtifacts
+.\run_demo.ps1 -LoadArtifacts
+```
+
+### 3. Run the notebook
 ```bash
 jupyter notebook "wine .ipynb"
 ```
