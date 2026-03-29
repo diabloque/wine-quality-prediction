@@ -10,15 +10,15 @@ A machine learning project that uses physicochemical properties of red wine to p
 
 ## Project Structure
 
-```
+
 wine-quality-prediction/
-├── winequality-red.csv  # Main data file
-├── wine .ipynb          # Notebook with full analysis
-├── demo.py              # Quick script to run predictions
-├── run_demo.ps1         # PowerShell shortcut for Windows
-├── requirements.txt     # Python packages to install
-└── README.md            # Project guide
-```
+winequality-red.csv  # Main data file
+wine .ipynb          # Notebook with full analysis
+demo.py              # Quick script to run predictions
+run_demo.ps1         # PowerShell shortcut for Windows
+requirements.txt     # Python packages to install
+README.md            
+
 
 ## Getting Started
 
